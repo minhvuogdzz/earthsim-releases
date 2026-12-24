@@ -33,5 +33,9 @@ Mẫu xe và xe máy (đã giảm chi tiết và nén lại cho trò chơi):
 - Honda SH 125: “Honda SH 125” của steveconrad82, CC Attribution (https://sketchfab.com/3d-models/07e1bc00d26f44958c0fa8062ce94e36)
 - Honda CBR600RR: “Honda CBR600RR” của joan151006, CC Attribution (https://sketchfab.com/3d-models/c55de4b5e63847e188add3736aed58bf)
 - ZiL-130: “ZiL-130” của nghesiyeubuom97, CC Attribution (https://sketchfab.com/3d-models/38e93a0437c84184a141fe44a5125e4f)
+- VinFast Lux A2.0: “Vinfast lux” của dannzjs, CC Attribution (https://sketchfab.com/3d-models/af669afdce674ebb83847a2b901ada84)
+- KIA K5 2021: “Kia Optima K5 2021 3d Modele” của rwwwewe, CC Attribution (https://sketchfab.com/3d-models/98b27f2c284146b7b64698f094c0f7d5)
+- Lexus LS 500h: “2023 Lexus LS 500h” của ddiaz-design, CC BY-NC-SA 4.0 (https://sketchfab.com/3d-models/457847960fd547f7b9e80d4ce6223283). Bản đã sửa dùng trong game được chia sẻ theo cùng giấy phép này, chỉ cho mục đích phi thương mại: https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Lexus LX 600: “LEXUS LX 600” của KINGSLEY_king, CC Attribution (https://sketchfab.com/3d-models/3780684a306b4549af6a258036d7ab27)
 
 Tên xe, kiểu dáng và logo thuộc về các hãng; dự án không liên kết và không được hãng nào bảo trợ. Ghi công dữ liệu bản đồ và ảnh vệ tinh hiển thị trong app.
